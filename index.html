@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Construyendo una identidad | Psicología</title>
+
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+<header>
+    <div class="logo">PSICOLOGÍA · UNAM</div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#proyecto">Proyecto</a>
+        <a href="#cartel">Cartel</a>
+        <a href="#documento">Documento</a>
+        <a href="#resultados">Resultados</a>
+    </nav>
+</header>
+
+
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <div class="institucion">
+            UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO
+            <br>
+            FES ZARAGOZA · LICENCIATURA EN PSICOLOGÍA
+        </div>
+
+        <h1>Construyendo<br>una identidad</h1>
+
+        <h2>
+            Expectativas sobre la carrera de Psicología:
+            expectativas y realidad
+        </h2>
+
+        <p>
+            Un acercamiento a las representaciones de la Psicología
+            en redes sociales y los cambios percibidos después
+            de la experiencia universitaria.
+        </p>
+
+        <a href="#proyecto" class="boton">
+            Explorar investigación ↓
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<section id="proyecto">
+
+    <div class="titulo">
+        <span>CONOCE NUESTRO TRABAJO</span>
+
+        <h2>Una investigación sobre expectativas</h2>
+
+        <p>
+            ¿La idea que tenemos de una carrera antes de ingresar
+            realmente coincide con lo que descubrimos al estudiarla?
+        </p>
+    </div>
+
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <div class="icono">🧠</div>
+            <h3>Planteamiento del problema</h3>
+            <p>Conoce la situación que dio origen a nuestra investigación.</p>
+            <button onclick="abrirModal('problema')">Leer más →</button>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🎯</div>
+            <h3>Objetivos</h3>
+            <p>Descubre qué buscamos analizar mediante este proyecto.</p>
+            <button onclick="abrirModal('objetivos')">Leer más →</button>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">💭</div>
+            <h3>Hipótesis</h3>
+            <p>Conoce nuestra propuesta sobre las redes sociales.</p>
+            <button onclick="abrirModal('hipotesis')">Leer más →</button>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">📚</div>
+            <h3>Justificación</h3>
+            <p>¿Por qué es importante estudiar este fenómeno?</p>
+            <button onclick="abrirModal('justificacion')">Leer más →</button>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🔬</div>
+            <h3>Metodología</h3>
+            <p>Conoce cómo se llevó a cabo la investigación.</p>
+            <button onclick="abrirModal('metodo')">Leer más →</button>
+        </div>
+
+        <div class="tarjeta">
+            <div class="icono">🌷</div>
+            <h3>Conclusiones</h3>
+            <p>Consulta las reflexiones derivadas del estudio.</p>
+            <button onclick="abrirModal('conclusiones')">Leer más →</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="investigacion" id="cartel">
+
+    <div class="titulo">
+        <span>EXPOSICIÓN VISUAL</span>
+        <h2>Cartel científico</h2>
+
+        <p>
+            Una representación visual de nuestro proyecto,
+            sus objetivos, metodología y resultados.
+        </p>
+    </div>
+
+    <div class="cartel-contenedor">
+
+        <img
+            src="Cartel.png"
+            alt="Cartel científico de la investigación"
+            class="cartel-imagen"
+            onclick="abrirModal('cartelGrande')"
+            onerror="mostrarAvisoCartel()"
+            id="imagenCartel"
+        >
+
+        <div id="avisoCartel" class="aviso-archivo">
+            <h3></h3>
+            <p></p>
+        </div>
+
+        <a href="Cartel.png" target="_blank" class="boton">
+            Ver cartel completo
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="documento" id="documento">
+
+    <div class="titulo">
+        <span>DOCUMENTACIÓN ACADÉMICA</span>
+        <h2>Nuestra investigación</h2>
+
+        <p>
+            Consulta el documento completo donde se desarrolla
+            el proceso de investigación.
+        </p>
+    </div>
+
+    <div class="pdf-contenedor">
+
+        <iframe
+            src="Proyecto.pdf"
+            title="Documento completo de investigación">
+        </iframe>
+
+        <a href="Proyecto.pdf"
+           target="_blank"
+           class="enlace-pdf">
+            Abrir o descargar documento completo ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="resultados" id="resultados">
+
+    <div class="titulo">
+        <span>ANÁLISIS DE RESULTADOS</span>
+        <h2>¿Qué encontramos?</h2>
+
+        <p>
+            Distribución de los participantes según el nivel
+            de influencia atribuido a las redes sociales.
+        </p>
+    </div>
+
+    <div class="estadisticas">
+
+        <div class="estadistica">
+            <h3>53.8%</h3>
+            <p>Influencia regular</p>
+            <small>28 participantes</small>
+
+            <div class="barra">
+                <div class="progreso" style="width:53.8%"></div>
+            </div>
+        </div>
+
+        <div class="estadistica">
+            <h3>46.2%</h3>
+            <p>Alta influencia</p>
+            <small>24 participantes</small>
+
+            <div class="barra">
+                <div class="progreso" style="width:46.2%"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="destacado">
+        <h3>Interpretación</h3>
+
+        <p>
+            Los resultados muestran una distribución relativamente
+            equilibrada entre ambas categorías, con un ligero
+            predominio de la influencia regular.
+        </p>
+
+        <p>
+            Esto permite identificar que las redes sociales
+            representan una fuente de información cuya influencia
+            percibida varía entre los estudiantes.
+        </p>
+    </div>
+
+</section>
+
+
+<section class="equipo">
+
+    <div class="titulo">
+        <span>DETRÁS DE LA INVESTIGACIÓN</span>
+        <h2>Nuestro equipo</h2>
+
+        <p>Estudiantes de la Licenciatura en Psicología.</p>
+    </div>
+
+    <div class="integrantes">
+
+        <div class="integrante">Yessica A. Apolonio Hernández</div>
+
+        <div class="integrante">Lizeth Díaz Aguilar</div>
+
+        <div class="integrante">Abigail J. Ornelas Becerra</div>
+
+        <div class="integrante">Frida M. Sánchez Chávez</div>
+
+    </div>
+
+    <p class="institucion-final">
+        Facultad de Estudios Superiores Zaragoza
+        <br>
+        Universidad Nacional Autónoma de México
+        <br>
+        2026
+    </p>
+
+</section>
+
+
+<div class="modal" id="modal">
+
+    <div class="modal-contenido">
+
+        <button class="cerrar" onclick="cerrarModal()">×</button>
+
+        <div id="contenidoModal"></div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    <strong>CONSTRUYENDO UNA IDENTIDAD</strong>
+
+    <p>
+        Expectativas sobre la carrera de Psicología:
+        expectativas y realidad.
+    </p>
+
+    <p>UNAM · FES Zaragoza · 2026</p>
+
+    <p>Proyecto académico de investigación.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
